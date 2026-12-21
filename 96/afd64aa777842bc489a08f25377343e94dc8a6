@@ -1,0 +1,37 @@
+Agent-prompts.md
+  s_433c1dc893e3fe::t_f0ce17ec17e952 1-53
+Contracts.md
+  s_433c1dc893e3fe::t_604cd8a7268890 1-40
+Evidence.md
+  s_433c1dc893e3fe::t_546e26bf9f233d 1-33
+Home.md
+  s_433c1dc893e3fe::t_e77b4a3bec3b8e 1-37
+Installation.md
+  s_433c1dc893e3fe::t_0aea3a3314fcd5 1-53
+Language-support.md
+  s_433c1dc893e3fe::t_4de9b81126385a 1-30
+Troubleshooting.md
+  s_433c1dc893e3fe::t_209596d7027e1f 1-44
+Worked-examples.md
+  s_433c1dc893e3fe::t_50f82c94467191 1-56
+_Footer.md
+  s_433c1dc893e3fe::t_66817354a4a396 1
+_Sidebar.md
+  s_433c1dc893e3fe::t_1c11e9ddbf4f4f 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "96afd64aa777842bc489a08f25377343e94dc8a6",
+  "prompts": {},
+  "sessions": {
+    "s_433c1dc893e3fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29423-321c-7b03-8371-f534bf069793",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mihail Gorelikov <215685653+mikegorelikoff@users.noreply.github.com>"
+    }
+  }
+}
